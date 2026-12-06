@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101522"><meta name="description" content="무한 차원 — 세계관과 인물 아카이브">
+<title>INFINITE DIMENSION | 무한 차원 기록보관소</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="홈"><span class="brand-mark">∞</span><span><b>INFINITE</b><small>DIMENSION ARCHIVE</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기">☰</button>
+  <nav id="mainNav">
+    <button class="nav-link active" data-view="home">HOME</button>
+    <button class="nav-link" data-view="characters">CHARACTERS</button>
+    <button class="nav-link" data-view="world">WORLD</button>
+    <button class="nav-link" data-view="story">STORY</button>
+    <button class="nav-link" data-view="archive">ARCHIVE</button>
+  </nav>
+  <button class="admin-open" id="adminOpen">관리자 <span>↗</span></button>
+</header>
+<main>
+<section class="view active" id="view-home">
+  <div class="hero">
+    <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">A RECORD OF WORLDS BEYOND</p>
+      <h1>무한한 세계,<br><em>끝나지 않는 이야기.</em></h1>
+      <p class="hero-desc">대격변 이후, 현실과 창작의 경계가 무너진 세계.<br>열 명의 주인공과 무수한 세계의 기록을 열람하세요.</p>
+      <div class="hero-actions"><button class="primary-btn" data-go="characters">인물 기록 열람 <span>→</span></button><button class="ghost-btn" data-go="world">세계관 탐색</button></div>
+    </div>
+    <div class="hero-art"><div class="portal"><div class="portal-core">∞</div><span class="portal-label">DIMENSIONAL<br>GATE / 0001</span></div><div class="floating f1">WORLD<br><b>∞</b></div><div class="floating f2">TIMELINE<br><b>BRANCHING</b></div><div class="floating f3">ARCHIVE<br><b>EST. 05Y</b></div></div>
+    <div class="hero-bottom"><span>ESTABLISHED AFTER THE GREAT CATASTROPHE</span><span>SCROLL TO EXPLORE ↓</span></div>
+  </div>
+  <div class="ticker"><span>INFINITE DIMENSION</span><i>✦</i><span>CHARACTER ARCHIVE</span><i>✦</i><span>WORLD RECORD</span><i>✦</i><span>INFINITE DIMENSION</span></div>
+  <section class="home-section">
+    <div class="section-heading"><div><p class="eyebrow">THE ARCHIVE</p><h2>기록보관소 안내</h2></div><p>흩어진 설정과 이야기를 하나의 아카이브에서.</p></div>
+    <div class="feature-grid">
+      <button class="feature-card" data-go="characters"><span class="feature-no">01 / PERSON</span><span class="feature-icon">✧</span><h3>CHARACTERS</h3><p>자캐와 연결된 열 명의 주인공.<br>각자의 능력과 존재를 기록합니다.</p><b>인물 목록 보기 ↗</b></button>
+      <button class="feature-card" data-go="world"><span class="feature-no">02 / WORLD</span><span class="feature-icon">◎</span><h3>WORLD</h3><p>무한 차원과 캐릭터 세계관.<br>세계의 구조와 법칙을 탐색합니다.</p><b>세계관 탐색 ↗</b></button>
+      <button class="feature-card" data-go="story"><span class="feature-no">03 / CHRONICLE</span><span class="feature-icon">⌁</span><h3>STORY</h3><p>대격변의 시작부터 5년 후까지.<br>새로운 시대의 흐름을 따라갑니다.</p><b>연대기 읽기 ↗</b></button>
+    </div>
+  </section>
+  <section class="quote-band"><span>“</span><p>자신이 만들어 낸 존재가<br>자신의 삶을 바꾸게 되리라는 사실을.</p><small>— 내가 만든 캐릭터가 되어 버렸다</small></section>
+</section>
+
+<section class="view page-view" id="view-characters">
+  <div class="page-hero"><p class="eyebrow">PERSONALITY / 001—010</p><h1>CHARACTER <em>ARCHIVE</em></h1><p>대격변 이후, 자신이 만들어 온 자캐와 현실적으로 연결된 열 명의 주인공.</p></div>
+  <div class="toolbar"><div class="search-wrap">⌕ <input id="characterSearch" placeholder="이름 또는 특징으로 검색..." aria-label="캐릭터 검색"></div><div class="filters" id="characterFilters"><button class="filter active" data-filter="all">ALL <small>10</small></button><button class="filter" data-filter="dragon">용 / 초월</button><button class="filter" data-filter="magic">마법 / 이능</button><button class="filter" data-filter="combat">전투 특화</button></div></div>
+  <div class="character-grid" id="characterGrid"></div>
+  <div class="notice-line">※ 캐릭터의 세부 설정은 원문 문서에 기재된 범위에서 정리되어 있습니다.</div>
+</section>
+
+<section class="view page-view" id="view-world">
+  <div class="page-hero"><p class="eyebrow">COSMOLOGY / WORLD STRUCTURE</p><h1>THE <em>WORLD</em></h1><p>하나의 현실을 넘어, 서로 다른 법칙과 가능성이 공존하는 무한 차원.</p></div>
+  <div class="world-layout">
+    <aside class="world-index"><p>WORLD INDEX</p><button class="world-tab active" data-world="infinite">01. 무한 차원</button><button class="world-tab" data-world="character">02. 캐릭터 세계관</button><button class="world-tab" data-world="structure">03. 세계의 구성</button><button class="world-tab" data-world="timeline">04. 시간선과 인과율</button><button class="world-tab" data-world="variety">05. 세계의 다양성</button><button class="world-tab" data-world="rules">06. 법칙과 한계</button></aside>
+    <article class="world-content" id="worldContent"></article>
+  </div>
+</section>
+
+<section class="view page-view" id="view-story">
+  <div class="page-hero"><p class="eyebrow">CHRONICLE / 000—005</p><h1>THE <em>STORY</em></h1><p>인간의 염원이 인과율이 되고, 세계의 경계가 무너진 시대의 기록.</p></div>
+  <div class="timeline">
+    <div class="timeline-item"><span class="time-tag">PROLOGUE / 00</span><div><h2>대격변 — 세계가 무너지기 시작한 날</h2><p>수많은 인간의 소망과 이상이 축적되어 하나의 거대한 힘, 인과율로 변질되었다. 세계와 세계가 서로를 침범하고, 서로 다른 법칙을 가진 차원들이 하나의 현실에 겹쳐지기 시작했다.</p><div class="story-tags"><span>인과율</span><span>차원 충돌</span><span>각성</span></div></div></div>
+    <div class="timeline-item"><span class="time-tag">AFTER THE EVENT</span><div><h2>새로운 질서의 형성</h2><p>차원의 충돌로 게이트와 탑, 이세계가 나타났다. 헌터 협회는 게이트 관리와 헌터 등록, 시민 보호 및 재난 대응을 맡으며 새로운 시대의 중심 조직으로 자리 잡았다.</p><div class="story-tags"><span>게이트</span><span>헌터 협회</span><span>길드</span><span>탑</span></div></div></div>
+    <div class="timeline-item"><span class="time-tag">YEAR 05</span><div><h2>5년 후 — 새로운 일상</h2><p>게이트와 헌터는 더 이상 생소한 존재가 아니게 되었다. 게이트 공략은 전문 직업이자 산업으로 자리 잡았고, 각성자와 비각성자가 공존하는 사회가 만들어졌다.</p><div class="story-tags"><span>헌터 산업</span><span>일상화</span><span>자캐 각성</span></div></div></div>
+    <div class="timeline-item"><span class="time-tag">THE BEGINNING</span><div><h2>컨텐츠의 이야기</h2><p>자신만의 캐릭터를 만들고 주변 사람들에게 선물해 온 컨텐츠. 평범한 하루의 끝, 자신이 창조한 존재와 연결되는 듯한 낯선 감각을 처음으로 느끼기 시작한다.</p><div class="story-tags"><span>컨텐츠</span><span>컨텐츠 엘</span><span>창작자와 자캐</span></div></div></div>
+  </div>
+  <div class="story-note"><b>세계관의 핵심 현상</b><p>대격변 이후 일부 사람들은 자신이 창조한 캐릭터의 힘을 얻거나, 외형과 존재 자체가 변화하는 경험을 한다. 그 과정에서 캐릭터의 기억과 감각, 과거의 고통까지 경험할 수 있다.</p></div>
+</section>
+
+<section class="view page-view" id="view-archive">
+  <div class="page-hero"><p class="eyebrow">REFERENCE / GLOSSARY</p><h1>DATA <em>ARCHIVE</em></h1><p>세계관을 이해하기 위한 주요 용어와 개념.</p></div>
+  <div class="glossary-grid" id="glossaryGrid"></div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">∞</span><span><b>INFINITE</b><small>DIMENSION ARCHIVE</small></span></a><p>© INFINITE DIMENSION · FAN-MADE WORLD ARCHIVE</p><span>BUILT FOR THE WORLDS BEYOND</span></footer>
+
+<div class="modal-backdrop" id="characterModal"><section class="character-modal"><button class="modal-close" id="modalClose">×</button><div id="characterDetail"></div></section></div>
+<div class="modal-backdrop" id="adminModal"><section class="admin-modal"><button class="modal-close" id="adminClose">×</button><p class="eyebrow">ARCHIVE CONTROL</p><h2>관리자 로그인</h2><p class="admin-help">Supabase에 등록된 관리자 계정으로 로그인하면 캐릭터 기록을 추가·수정할 수 있습니다.</p><form id="loginForm"><input type="email" id="adminEmail" placeholder="이메일" required><input type="password" id="adminPassword" placeholder="비밀번호" required><button class="primary-btn" type="submit">로그인</button></form><p id="adminStatus" class="status"></p><div id="adminPanel" hidden><div class="admin-head"><b>캐릭터 기록 관리</b><button class="ghost-btn" id="logoutBtn">로그아웃</button></div><form id="characterForm"><input type="hidden" id="editId"><input id="editName" placeholder="이름" required><input id="editAlias" placeholder="별칭 / 자캐"><input id="editRole" placeholder="한 줄 소개"><textarea id="editDesc" placeholder="상세 설명" rows="4" required></textarea><input id="editTags" placeholder="분류 태그 (쉼표로 구분)"><input id="editImage" placeholder="이미지 URL (선택)"><button class="primary-btn" type="submit">저장</button><button type="button" class="ghost-btn" id="resetForm">새 기록 작성</button></form><div id="adminCharacterList"></div></div></section></div>
+<div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
